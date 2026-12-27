@@ -1,0 +1,9 @@
+build/
+build-*/
+.vs/
+*.user
+*.exe
+*.dll
+*.7z
+*.log
+*.dmp
